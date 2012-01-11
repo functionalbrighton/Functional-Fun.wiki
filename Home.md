@@ -4,4 +4,4 @@ Welcome to the Functional-Fun wiki!
 
 ## Past sessions
 
-* [2011-09-20](2011 09 20)
+* [2011-09-20](2011-09-20)
