@@ -5,3 +5,4 @@ Welcome to the Functional-Fun wiki!
 ## Past sessions
 
 * [2011-09-20](wiki/2011-09-20)
+* [2012-01-17](wiki/2012-01-17)
