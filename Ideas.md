@@ -10,6 +10,7 @@
 * generic programming, scrapping boilerplate
 * better way to do lazy IO iteratee/conduit
 * lens?
+* effective use of the State Monad
 
 # Paper reading (backup plan)
 
