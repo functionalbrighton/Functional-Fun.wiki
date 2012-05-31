@@ -16,4 +16,6 @@
 
 When in doubt, let's read some papers together!
 
+* [This!](http://community.haskell.org/~simonmar/papers/strategies.pdf) - is pretty cool, might be too long for one session though.
+
 
