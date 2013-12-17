@@ -14,10 +14,6 @@
 
 # Functional languages
 
-* F#. Intro talk from someone where who does their coding on Linux/Mac 
-  so we can all give it a go on the night.
-* Tony on Rust... when he has a working laptop. November?
-
 * Solving a problem in a variety of languages. Ideally a simple problem 
   that can be tackled on the night. Worked well for Euler.
    - http://www.matasano.com/articles/crypto-challenges/
