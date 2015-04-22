@@ -7,7 +7,7 @@
    - ICFP Competition 
 * Async compared in different languages 
 
-# Sessions needed someone to lead
+# Sessions needing someone to lead
 
 * Functional web frameworks
 * Functional alternatives to JavaScript (elm, purescript etc)
