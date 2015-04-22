@@ -1,34 +1,34 @@
-# General FP
+# Session requiring less planning
 
-* Typeclasses / functional terminology:
-   * Explaining terms (applicative functor etc) in code in various languages.
-   * Popular option for next session.
-   * @davegurnell - recently read this series on Scalaz. Has links to LYAHFGG.
-     I'd be happy to take point on a term or two from a Scala point of view.
-     http://eed3si9n.com/learning-scalaz
-* Functional web frameworks
-* Specification based testing (QuickCheck, SmallCheck)
-* Laziness
-* What is type level programming?
-* Dependent types (Connor?)
-
-# Functional languages
-
+* Explaining terms (applicative functor etc) in code in various languages.
 * Solving a problem in a variety of languages. Ideally a simple problem 
   that can be tackled on the night. Worked well for Euler.
    - http://www.matasano.com/articles/crypto-challenges/
    - ICFP Competition 
+* Async compared in different languages 
+
+# Sessions needed someone to lead
+
+* Functional web frameworks
+* Functional alternatives to JavaScript (elm, purescript etc)
+* Functional Reactive: what is it? it seems to be be a big deal.
+* Property based testing (QuickCheck, SmallCheck)
+* Laziness
+* What is type level programming?
+* Dependent types (Connor?)
+* Proof Systems: an introduction
+* Games/AI
+* Logic programming - or do we need to form a new meetup for this ;-)
+* Architecture: is there a functional approach?
 * Picking a functional pearl and going through it.
-
-
-# Advanced ideas
-
+* Probabilistic Programming (if there's a functional angle)
 * Generic programming, scrapping boilerplate
 * Better way to do lazy IO iteratee/conduit
-* Lens?
-* Effective use of the State Monad
-* Dependent types (Miles show and tell?)
-* Category theory: why and what? (presentation offered by Robin)
+* Effective use of the State Monad (ditto for Reader etc)
+* State: Monads, STM, and other techniques.
+* Dependent types
+* Idris
+* Category theory: why and what? (Robin?)
 
 # Paper reading
 
