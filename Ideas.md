@@ -19,6 +19,10 @@
 * Proof Systems: an introduction
 * Games/AI
 * Logic programming - or do we need to form a new meetup for this ;-)
+* Predicate Logic
+* OCaml mirageOs
+* Let's all learn Haskell
+* Something about graph databases
 * Architecture: is there a functional approach?
 * Picking a functional pearl and going through it.
 * Probabilistic Programming (if there's a functional angle)
